@@ -1,0 +1,16 @@
+torch
+transformers
+peft
+accelerate
+qwen-vl-utils
+vllm
+decord
+torchcodec
+pytrec_eval-terrier
+numpy
+tqdm
+pillow
+pandas
+pyarrow
+tensorboard
+openai

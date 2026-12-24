@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+outputs/
+# videos / page images / text collections are large and not tracked;
+# annotation/retrieval files under data/ are distributed with the repo
+*.mp4
+data/multivent_2_train_videos/
+data/multivent_2_test_videos/
+data/mmdocir/MMDocIR_pages.parquet
+data/mmdocir/images_train/
+data/mmdocir/rank_list_mmdocir_train.jsonl
+data/trec/collection.tsv
+data/trec/rank_list_trec_train.jsonl
+.DS_Store
